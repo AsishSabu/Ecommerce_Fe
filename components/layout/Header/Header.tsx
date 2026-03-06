@@ -12,7 +12,7 @@ const Header = () => {
 
   return (
     <>
-      <header className="fixed left-0 top-0 w-full z-50 bg-white shadow-sm">
+      <header className="left-0 top-0 w-full z-50 bg-white shadow-sm">
         <div className="flex justify-between items-center max-w-5xl mx-auto px-4 py-2">
           <div className="flex items-center gap-2 ">
             <button className="lg:hidden " onClick={() => setOpen(true)}>
